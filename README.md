@@ -29,6 +29,5 @@ Get the roman-urdu-sentiment model folder
 Download the fine-tuned model from https://huggingface.co/YOUR_HF_USERNAME/roman-urdu-sentiment and place it in ./roman-urdu-sentiment inside the project folder (or download it with huggingface-cli download YOUR_HF_USERNAME/roman-urdu-sentiment --local-dir roman-urdu-sentiment).   Start the FastAPI serverBashuvicorn main:app --reload --port 8000
 Open the app in your browser
 Visit http://127.0.0.1:8000 (do not open frontend/index.html directly as a file). Type a Roman Urdu comment and click Check sentiment.   
-Before pushing to GitHub, double-check that `roman-urdu-sentiment/` is listed in `.gitignore` and is not included in your GitHub commit[cite: 9].
 <img width="1920" height="1084" alt="Screenshot From 2026-11-29 17-27-41" src="https://github.com/user-attachments/assets/ac999a2c-eb50-4b2a-b6a4-f9f9a0cdf87d" />
 
